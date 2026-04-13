@@ -1,0 +1,8 @@
+
+==== 电商智能运营报告 ====
+会话ID：5badf2fe-d2fa-42bc-9631-515d3f487a83
+用户问题：帮我查订单 123456
+思考过程：用户需要查询订单123456的详细信息，我需要调用query_order工具来获取该订单的数据。
+处理结果：订单123456查询失败：(1054, "Unknown column 'product_name' in 'field list'")
+会话记录：[{'role': 'user', 'content': '帮我查订单 123456'}, {'role': 'assistant', 'content': '订单123456查询失败：(1054, "Unknown column \'product_name\' in \'field list\'")'}]
+========================
